@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Cuoricino ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- AUDIO YANG TETAP PLAY SAMPAI USER TUTUP WEBSITE -->
+<audio id="bgm" loop>
+    <source src="audio/videoplayback.mp3" type="audio/mp3">
+</audio>
+
+<!-- WRAPPER -->
+<div id="app">
+
+    <!-- PAGE 1 -->
+    <section class="page active" id="page1">
+        <h1>Ciao Cuoricino ❤️</h1>
+        <p>Are you ready for your birthday surprise?</p>
+        <button class="meme-button next-button" onclick="nextPage()">
+            Start <i class="fas fa-heart"></i>
+        </button>
+    </section>
+
+    <!-- PAGE 2 -->
+    <section class="page" id="page2">
+        <div class="meme-container">
+            <div class="image-wrapper float">
+                <img src="assets/hellocat.jpg" class="meme-image">
+            </div>
+            <p>Choose one!</p>
+
+            <div class="button-container">
+                <button class="meme-button back-button" onclick="backPage()">
+                    <i class="fas fa-arrow-left"> BACK</i>
+                </button>
+                <button class="meme-button stop-button" onclick="stopAction()">
+                    <i class="fas fa-stop"></i> STOP
+                </button>
+                <button class="meme-button next-button" onclick="nextPage()">
+                    NEXT <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE 3 -->
+    <section class="page" id="page3">
+        <div class="meme-container">
+            <div class="image-wrapper float">
+                <img src="assets/lovedog.jpg" class="meme-image">
+            </div>
+
+            <p>ACCEPT THE GIFT PER FAVORE</p>
+
+            <div class="button-container">
+                <button class="meme-button back-button" onclick="backPage()">
+                    <i class="fas fa-arrow-left"> BACK</i>
+                </button>
+                <button class="meme-button stop-button" onclick="stopAction()">
+                    <i class="fas fa-stop"></i> NO
+                </button>
+                <button class="meme-button next-button" onclick="nextPage()">
+                    YES <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+<!-- ============================== -->
+<!--   PAGE 4: PICK A PRESENT 🎁    -->
+<!-- ============================== -->
+<section class="page" id="page4">
+    <h1>PRESENT FOR YOU</h1>
+    <p>Click any gift to open 💙</p>
+
+    <div class="gift-grid">
+
+        <!-- GIFT 1 -->
+        <div class="gift-box" onclick="openGift(1)">
+            <img src="assets/monkeythinking.jpg">
+            <p>Reasons Why I Love You</p>
+        </div>
+
+        <!-- GIFT 2 -->
+        <div class="gift-box" onclick="openGift(2)">
+            <img src="assets/dogsmile.jpg">
+            <p>Memories</p>
+        </div>
+
+        <!-- GIFT 3 -->
+        <div class="gift-box" onclick="openGift(3)">
+            <img src="assets/game.jpg">
+            <p>Games</p>
+        </div>
+
+        <!-- GIFT 4 -->
+        <div class="gift-box" onclick="openGift(4)">
+            <img src="assets/flowur.jpg">
+            <p>Birthday Love Letter</p>
+        </div>
+
+        <!-- GIFT 5 -->
+        <div class="gift-box" onclick="openGift(5)">
+            <img src="assets/hammy.jpg">
+            <p>Generator</p>
+        </div>
+
+        <!-- GIFT 6 -->
+        <div class="gift-box" onclick="openGift(6)">
+            <img src="assets/doglaugh.jpg">
+            <p>Spin Wheel</p>
+        </div>
+
+        <!-- GIFT 7 -->
+        <div class="gift-box" onclick="openGift(7)">
+            <img src="assets/starmap.jpg">
+            <p>Star Map</p>
+        </div>
+
+        <!-- GIFT 8 -->
+        <div class="gift-box" onclick="openGift(8)">
+            <img src="assets/catshaka.jpg">
+            <p>Open When Letters</p>
+        </div>
+
+        <!-- GIFT 9 -->
+        <div class="gift-box" onclick="openGift(9)">
+            <img src="assets/bubey.jpg">
+            <p>Surprise!</p>
+        </div>
+
+    </div> <!-- END GRID -->
+
+    <!-- BUTTONS DI TENGAH -->
+    <div class="button-container-last">
+        <button class="meme-button back-button" onclick="backPage()">
+            <i class="fas fa-arrow-left"> BACK</i>
+        </button>
+
+        <button class="meme-button stop-button" onclick="stopAction()">
+            <i class="fas fa-stop"></i> STOP
+        </button>
+
+        <button class="meme-button next-button" onclick="nextPage()">
+            NEXT <i class="fas fa-arrow-right"></i>
+        </button>
+    </div>
+</section>
+ 
+<!-- ======================= GIFT 1 ======================= -->
+<section class="page" id="gift1">
+    <h2 class="love-title">Reasons Why I Love You ❤️</h2>
+
+    <div class="love-container">
+        <p class="love-intro">
+            Because loving you is the greatest thing I've ever done,  
+            and here are all the little reasons why my heart chose you — every single day.
+        </p>
+
+    <ul class="love-list-pretty">
+            <li>You make me feel like the luckiest person alive just by being in my life.</li>
+            <li>Your smile lights up my entire world, even on my darkest days.</li>
+            <li>I love the way you care for me, always making sure I'm okay.</li>
+            <li>You inspire me to be a better person every single day.</li>
+            <li>Your laugh is the sweetest melody I’ve ever heard.</li>
+            <li>I love how you see the good in me even when I struggle to see it myself.</li>
+            <li>You are my safe place, my calm in the storm.</li>
+            <li>The way your eyes sparkle when you're happy fills my heart with joy.</li>
+            <li>You trust me with your heart, and I promise to always protect it.</li>
+            <li>I love how you challenge me to grow and be my best self.</li>
+            <li>Your voice is my favorite sound, especially when you say my name.</li>
+            <li>You always know how to make me smile, even when I don’t feel like it.</li>
+            <li>Your kindness and compassion make the world a better place.</li>
+            <li>You make even the simplest moments feel magical.</li>
+            <li>I admire how strong and resilient you are, no matter what life throws at you.</li>
+            <li>You have a way of understanding me that no one else does.</li>
+            <li>I love how you believe in me, even when I doubt myself.</li>
+            <li>You’ve taught me what true love really means.</li>
+            <li>I love your quirks and all the little things that make you unique.</li>
+            <li>The way you look at me makes me feel truly loved.</li>
+            <li>You are my greatest adventure, and I cherish every moment with you.</li>
+            <li>I adore your sense of humor and how you always know how to make me laugh.</li>
+            <li>You make me feel like I’m home, no matter where we are.</li>
+            <li>I love the way you dream big and chase after your goals.</li>
+            <li>You have the most beautiful soul I’ve ever known.</li>
+            <li>I trust you with my heart, and I know you’ll never let it break.</li>
+            <li>Your hugs feel like the safest warmest place on Earth.</li>
+            <li>I love how we can talk about anything and everything.</li>
+            <li>You’ve shown me the true meaning of loyalty and trust.</li>
+            <li>Your intelligence and brilliance inspire me every day.</li>
+            <li>The way you support me and encourage me means everything to me.</li>
+            <li>I love how you’re not afraid to be yourself around me.</li>
+            <li>You make me feel important, like I’m the only one who matters to you.</li>
+            <li>I adore how passionate you are about the things you love.</li>
+            <li>You bring out the best in me, and I’m forever grateful for that.</li>
+            <li>I love how patient you are with me.</li>
+            <li>Your honesty and openness create a bond I treasure deeply.</li>
+            <li>You make life so much sweeter just by being in it.</li>
+            <li>I admire how you handle difficult situations with strength.</li>
+            <li>You’re my partner, my confidant, and my best friend.</li>
+            <li>I love your bravery in being vulnerable with me.</li>
+            <li>Your positivity and optimism are contagious.</li>
+            <li>You make me feel loved effortlessly.</li>
+            <li>You always manage to calm my fears.</li>
+            <li>You know how to bring out the best version of me.</li>
+            <li>You make the world feel softer and brighter.</li>
+            <li>You make me feel heard, truly heard.</li>
+            <li>Your presence alone brings me comfort.</li>
+            <li>You inspire me to never stop learning and growing.</li>
+            <li>You make even boring days feel special just by being part of them.</li>
+    </ul>
+
+    <div class="button-container">
+        <button class="meme-button back-button" onclick="backPageGift()">
+             BACK
+        </button>
+    </div>
+</section>
+
+<!-- ======================= GIFT 2 ======================= -->
+<section class="page" id="gift2">
+    <h2>Our Memories 📸</h2>
+
+    <div class="gallery">
+        <img src="assets/mem1.jpg">
+        <img src="assets/mem2.jpg">
+        <img src="assets/mem3.jpg">
+    </div>
+
+    <div class="button-container">
+        <button class="meme-button back-button" onclick="backPageGift()">
+             BACK
+        </button>
+    </div>
+</section>
+
+<!-- ======================= GIFT 3 ======================= -->
+<section class="page" id="gift3">
+    <h2>Mini Games 🎮</h2>
+    <p>Choose a game:</p>
+
+    <div class="games-list">
+        <button onclick="alert('Coming soon 😽')">Cat Dodge</button>
+        <button onclick="alert('Coming soon 🐶')">Dog Jump</button>
+        <button onclick="alert('Coming soon ⭐')">Catch the Heart</button>
+    </div>
+
+    <div class="button-container">
+        <button class="meme-button back-button" onclick="backPageGift()">
+             BACK
+        </button>
+    </div>
+</section>
+
+<!-- ======================= GIFT 4 ======================= -->
+<section class="page" id="gift4">
+    <div class="letter-container">
+        <h2 class="letter-title">Birthday Love Letter for Mon Doudou 💌</h2>
+
+        <div class="letter-content">
+            <p>My dearest Luca, my love, mio marito (soon ehe)</p>
+
+            <p>
+                On this day, the world became brighter, softer, and infinitely more beautiful—because you were born.
+                Every year, your birthday reminds me not just of the passage of time, but of the miracle that I get to
+                walk beside you in this life. You are my heart’s greatest blessing, my sweetest dream made real, and
+                the love that fills every quiet corner of my soul.
+            </p>
+
+            <p>
+                When I look at you, I see more than the man I adore—I see the laughter that heals me, the strength that
+                steadies me, and the tenderness that makes me believe in forever. You are the poetry in my days, the music
+                in my silence, and the light that guides me when the world feels heavy.
+            </p>
+
+            <p>
+                I love the way your smile carries warmth that no winter could ever freeze, the way your voice feels like
+                home even when I am far away, and the way your presence turns ordinary moments into memories I treasure.
+                You are not just my boyfriend—you are my confidant, my partner, my safe place, and my greatest adventure.
+            </p>
+
+            <p>
+                On your birthday, I wish for you all the joy your heart can hold, all the dreams your hands can reach,
+                and all the love your soul can embrace. I want you to know that I will be here through every sunrise
+                and sunset, through every triumph and trial, choosing you again and again, with a love that deepens as
+                the days unfold.
+            </p>
+
+            <p>
+                Happy Birthday, my darling. May this year bring you endless happiness, and may you always feel the depth
+                of my love—today, tomorrow, and for all the years to come.
+            </p>
+
+            <p class="signature">Forever yours,<br>  
+                <span>your wife (soon), Salsa :3</span>
+            </p>
+        </div>
+
+        <div class="button-container">
+            <button class="meme-button back-button" onclick="backPageGift()">BACK</button>
+        </div>
+    </div>
+</section>
+
+<!-- ======================= GIFT 5 ======================= -->
+<section class="page" id="gift5">
+    <h2>Love Generator 💙</h2>
+
+    <p id="generatedText">Click the button!</p>
+
+    <button onclick="generateLove()" class="primary">Generate 💫</button>
+
+    <div class="button-container">
+        <button class="meme-button back-button" onclick="backPageGift()">
+             BACK
+        </button>
+    </div>
+</section>
+
+<!-- ======================= GIFT 6 ======================= -->
+<section class="page" id="gift6">
+    <h2>Spin Wheel 🎡</h2>
+
+    <div class="wheel-area">
+        <img src="assets/spinwheel.png" class="wheel" id="spinWheel">
+        <button onclick="spinWheel()" class="primary">SPIN!</button>
+    </div>
+
+    <div class="button-container">
+        <button class="meme-button back-button" onclick="backPageGift()">
+             BACK
+        </button>
+    </div>
+</section>
+
+<!-- ======================= GIFT 7 ======================= -->
+<section class="page" id="gift7">
+    <div class="star-container">
+ 
+    <h2 class="star-title">Your Star Map ✨</h2>
+
+    <!-- Star Map Image -->
+        <div class="star-image-wrapper">
+            <img src="assets/lucamoon.png" alt="Star Map" class="star-map-img">
+        </div>
+
+        <div class="star-text">
+            <p>
+                On this night, the stars aligned to celebrate you. Every constellation whispers of our love,
+                and this map is a reminder that the universe itself shines brighter because you are in it.
+            </p>
+
+            <p>
+                On November 27, 2004, the heavens marked your arrival with wonder— a waning gibbous moon glowing
+                at 99%, casting its silver light across the sky, while the Orionid meteors danced like sparks
+                of destiny. The cosmos itself seemed to rejoice, painting the night with brilliance, as if to
+                say the world had gained someone extraordinary.
+            </p>
+
+            <p>
+                Just as the moon illuminated the darkness and the meteors traced paths of fire across the heavens,
+                you illuminate my life and set my heart ablaze. This map is not only a reflection of the stars above,
+                but of the infinite love I hold for you.
+            </p>
+        </div>
+
+        <!-- Second photo -->
+        <div class="star-photo-wrapper">
+            <img src="assets/orionid.png" alt="Moon Phase" class="star-extra-img">
+        </div>
+
+        <button class="back-btn" onclick="backPageGift()">← Back</button>
+    </div>
+</section>
+
+<!-- ======================= GIFT 8 ======================= -->
+<section class="page" id="gift8">
+    <h2>Open-When Letters 💌</h2>
+
+    <div class="open-when">
+        <button>When you're sad</button>
+        <button>When you miss me</button>
+        <button>When you can't sleep</button>
+    </div>
+
+    <div class="button-container">
+        <button class="meme-button back-button" onclick="backPageGift()">
+             BACK
+        </button>
+    </div>
+</section>
+
+<!-- ======================= GIFT 9 ======================= -->
+<section class="page" id="gift9">
+    <h2>Your Surprise 🎁</h2>
+
+    <p>You didn’t expect this far huh 😼</p>
+    <img src="assets/surprise.jpg" class="surprise-img">
+
+    <button onclick="nextPageGift()" class="primary">Next →</button>
+
+    <div class="button-container">
+        <button class="meme-button back-button" onclick="backPageGift()">
+             BACK
+        </button>
+    </div>
+</section>
+
+</div>
+
+<!-- ========== gift10: Blow Candles ========== -->
+<section class="page" id="gift14">
+  <h2>Blow the Candles 🎂</h2>
+
+  <div class="candle-area">
+    <div class="cake">
+      <!-- simple cake made with divs so CSS flame can be animated -->
+      <div class="cake-body">
+        <div class="candles">
+          <div class="candle"><span class="flame"></span></div>
+          <div class="candle"><span class="flame"></span></div>
+          <div class="candle"><span class="flame"></span></div>
+        </div>
+        <img src="assets/kue-removebg-preview.png" alt="cake" class="cake-img">
+      </div>
+    </div>
+
+    <div class="candle-controls">
+      <button class="primary" onclick="blowCandle()">Blow! 💨</button>
+      <p class="small">BEBEYYY!!! MAKE A WISH AND CLICK BLOW OK :></p>
+    </div>
+  </div>
+
+  <div class="button-container">
+                <button class="meme-button back-button" onclick="backPageGift()">
+                    <i class="fas fa-arrow-left"> BACK</i>
+                </button>
+                <button class="meme-button stop-button" onclick="stopAction()">
+                    <i class="fas fa-stop"></i> STOP
+                </button>
+                <button class="meme-button next-button" onclick="nextPage()">
+                    NEXT <i class="fas fa-arrow-right"></i>
+                </button>
+
+</section>
+
+<!-- ========== gift11: Bouquet Animation ========== -->
+<section class="page" id="gift11">
+  <h2>Bouquet for You 🌸</h2>
+
+  <div class="bouquet-area">
+    <img src="assets/buket-removebg-preview.png" alt="bouquet" class="bouquet-img">
+    <div class="hearts-layer" id="heartsLayer"></div>
+
+    <div style="margin-top:18px;">
+      <button class="primary" onclick="animateBouquet()">Show Bouquet ✨</button>
+      <p class="small">surprise surprise, click the button xixixi</p>
+    </div>
+  </div>
+
+  <div class="button-container-last">
+                <button class="restart-button" onclick="restartPage()">
+                    <i class="fas fa-arrow-rotate"> RESTART </i>
+                </button>
+
+</section>
+</div>
+
+<footer class="footer">
+    <div class="footer-content">
+        <p>© 2025 • For my MAN, Luca only 🤍</p>
+        <p class="madeby">made with <i class="fas fa-heart"></i> by your queen, Salsa</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
